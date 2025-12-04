@@ -1,0 +1,297 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: white;
+    font-family: "Poppins", sans-serif;
+    color: black;
+    width: 100%;
+}
+
+/* HEADER */
+header {
+    width: 100%;
+    height: 6vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 3vw;
+    box-shadow: 0px 0px 1px black;
+}
+
+/* LOGO */
+.uper-logo {
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.logo{
+    width: 17vw;
+    height: 6vw;
+    background-image: url('./logo.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* NAVIGATION */
+nav ul {
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    gap: 3vw;
+    list-style: none;
+}
+nav ul li a {
+    position: relative;
+    text-decoration: none;
+    font-size: 1.2vw;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.7);
+    padding-bottom: 0.3vw;
+    top: 0.9vw;
+}
+
+/* Create the underline */
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 3px;
+    background-color: green;
+    transition: width 0.3s ease-in-out;
+    border-radius: 20px;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+nav ul li a:hover {
+    color: green;
+}
+nav ul li a.active {
+    color: green; 
+}
+
+nav ul li a.active::after {
+    width: 100%;
+    background-color: green; 
+}
+
+.uper-btn {
+    display: flex;
+    gap: 1vw;
+}
+
+.uper-btn button {
+    padding: 0.7vw 1.5vw;
+    font-size: 1vw;
+    border: none;
+    border-radius: 7px;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+}
+
+.uper-btn button:hover {
+    opacity: .8;
+}
+.uper-hero{
+    width: 100%;
+    height: 50vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+/* HERO SECTION */
+.uper-hero {
+    width: 100%;
+    min-height: 50vw;
+    display: flex;
+    flex-direction: row; /* side-by-side form and content */
+    justify-content: space-around;
+    align-items: center;
+    padding: 5vw 3vw;
+    gap: 3vw;
+    color: balck;
+    flex-wrap: wrap;
+}
+
+/* HERO CONTENT */
+.hero-contant {
+    flex: 1;
+    max-width: 45%;
+}
+
+.uper-head .head {
+    font-size: 2.5vw;
+    font-weight: 700;
+    margin-bottom: 1vw;
+}
+
+.uper-heading .heading {
+    font-size: 2vw;
+    margin-bottom: 1.5vw;
+}
+
+.uper-para .para {
+    width: 100%;
+    font-size: 1.5vw;
+    line-height: 1.5;
+    margin-bottom: 2vw;
+    max-width: 90%;
+}
+.uper-para1{
+    width: 100%;
+    height: 3vw;
+    /* background-color: red; */
+    margin-bottom: 1vw;
+}
+.para1{
+    font-size: 1vw;
+}
+/* HERO BUTTONS */
+.uper-btn1 {
+    display: flex;
+    gap: 1.5vw;
+    margin-bottom: 2vw;
+}
+
+.uper-btn1 .btn3 {
+    padding: 0.8vw 2vw;
+    font-size: 1vw;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    background-color: green;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.uper-btn1 .btn3:hover {
+    background-color: #00aa00;
+}
+
+/* HERO SPAN TAGS */
+.hero-span span {
+    display: inline-block;
+    margin-right: 1vw;
+    background-color: green;
+    color: white;
+    padding: 0.3vw 1vw;
+    border-radius: 20px;
+    font-size: 0.9vw;
+}
+
+/* FORM STYLING */
+.uper-form {
+    flex: 1;
+    max-width: 35%;
+    background-color: #111;
+    padding: 2vw;
+    border-radius: 15px;
+    color: white;
+}
+
+.uper-form .heading1 {
+    font-size: 1.5vw;
+    margin-bottom: 1vw;
+    font-weight: 600;
+}
+
+.uper-form .para {
+    font-size: 1vw;
+    margin-bottom: 1.5vw;
+}
+
+.uper-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 1vw;
+}
+
+.uper-form input {
+    padding: 0.8vw 1vw;
+    border-radius: 7px;
+    border: 1px solid #333;
+    font-size: 1vw;
+    outline: none;
+    background-color: #222;
+    color: white;
+}
+
+.uper-form input:focus {
+    border: 1px solid green;
+}
+.spam{
+    width: 100%;
+    height: 3vw;
+    display: flex;
+    justify-content: start;
+    align-items: end;
+}
+.uper-form button {
+    margin-top: 1vw;
+    padding: 0.8vw;
+    font-size: 1vw;
+    border-radius: 7px;
+    border: none;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.uper-form button:hover {
+    background-color: #00aa00;
+}
+/* HERO SPAN TAGS WITH GLASS EFFECT */
+.hero-span span {
+    display: inline-block;
+    margin-right: 1vw;
+    background: rgba(0, 255, 0, 0.2); /* light hacker green with transparency */
+    color: rgb(54, 54, 54);
+    padding: 0.1vw 1vw;
+    border-radius: 15px;
+    font-size: 0.9vw;
+    font-weight: 600;
+    backdrop-filter: blur(5px); /* glass effect */
+    border: 1px solid rgba(0, 255, 0, 0.4); /* subtle border */
+    transition: all 0.3s ease;
+}
+
+.hero-span span:hover {
+    background: rgba(0, 255, 0, 0.4); /* slightly darker on hover */
+    color: #ffffff; /* text pops on hover */
+    transform: scale(1.1);
+}
+.uper-para3{
+    width: 100%;
+    height: 3vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .uper-hero {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .hero-contant, .uper-form {
+        max-width: 90%;
+    }
+}
